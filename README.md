@@ -227,22 +227,53 @@ Bilingual (ES/EN) portfolio with an animated pixel-art background, a self-typing
 ### ⚡ Activity
 
 <!--START:ACTIVITY-->
-_Generating…_
+| Metric | Value |
+| --- | ---: |
+| Contributions (last 12 months) | **70** |
+| Commits (last 12 months) | **66** |
+| Pull requests (last 12 months) | **0** |
+| Contributions (last 30 days) | **4** |
+| Active days (last 12 months) | **16** |
+| Current streak | **1 day** |
+| Longest streak | **3 days** |
+| Public repositories | **8** |
+| Stars received | **0** |
 <!--END:ACTIVITY-->
 
 ### 🧮 Most used languages
 
 <!--START:LANGUAGES-->
-_Generating…_
+<p align="center"><img src="https://skillicons.dev/icons?i=dart,py,html,css,cpp,js,java&perline=8" /></p>
+
+```text
+Dart        █████████████████░░░░░░░   71.9 %
+Python      ███░░░░░░░░░░░░░░░░░░░░░   13.9 %
+HTML        █░░░░░░░░░░░░░░░░░░░░░░░    6.1 %
+CSS         █░░░░░░░░░░░░░░░░░░░░░░░    4.0 %
+C++         █░░░░░░░░░░░░░░░░░░░░░░░    1.3 %
+JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    1.1 %
+CMake       █░░░░░░░░░░░░░░░░░░░░░░░    1.0 %
+Java        █░░░░░░░░░░░░░░░░░░░░░░░    0.6 %
+```
+<sub>Share of code by bytes across my own public repositories (forks excluded).</sub>
 <!--END:LANGUAGES-->
 
 ### 🕒 Recently updated repositories
 
 <!--START:REPOS-->
-_Generating…_
+| Repository | Description | Language | Last push |
+| --- | --- | --- | --- |
+| [Adopt-Me-Now](https://github.com/IngGMunoz/Adopt-Me-Now) | Aplicacion web para adoptar mascotas | Python | 2026-10-05 |
+| [FlexiDrive](https://github.com/IngGMunoz/FlexiDrive) | FlexiDrive es una aplicación móvil de alquiler de vehículos por horas que permite a los usuarios reservar autos de forma rápida, flexible y completamente digital. Gestiona disponibilidad en tiempo real y calcula automáticamente el costo según el tiempo de uso. | Dart | 2026-08-29 |
+| [Selector-Empresas](https://github.com/IngGMunoz/Selector-Empresas) | Empresas Web | HTML | 2025-10-02 |
+| [Programaci-n-orientada-a-objetos](https://github.com/IngGMunoz/Programaci-n-orientada-a-objetos) | — | — | 2025-09-11 |
+| [Discord-developing](https://github.com/IngGMunoz/Discord-developing) | Making a bot. | JavaScript | 2025-08-14 |
+| [ToDoApp-Grupo1-](https://github.com/IngGMunoz/ToDoApp-Grupo1-) | Mini proyecto web segunda vez | Python | 2025-08-11 |
 <!--END:REPOS-->
 
-<p align="right"><!--START:UPDATED--><!--END:UPDATED--></p>
+<p align="right"><!--START:UPDATED-->
+<sub>Last updated: 2026-12-20 14:22 (UTC−5)</sub>
+<!--END:UPDATED--></p>
 
 ---
 
