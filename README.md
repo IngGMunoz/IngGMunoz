@@ -229,10 +229,10 @@ Bilingual (ES/EN) portfolio with an animated pixel-art background, a self-typing
 <!--START:ACTIVITY-->
 | Metric | Value |
 | --- | ---: |
-| Contributions (last 12 months) | **70** |
-| Commits (last 12 months) | **66** |
-| Pull requests (last 12 months) | **0** |
-| Contributions (last 30 days) | **4** |
+| Contributions (last 12 months) | **75** |
+| Commits (last 12 months) | **69** |
+| Pull requests (last 12 months) | **1** |
+| Contributions (last 30 days) | **9** |
 | Active days (last 12 months) | **16** |
 | Current streak | **1 day** |
 | Longest streak | **3 days** |
@@ -272,7 +272,7 @@ Java        █░░░░░░░░░░░░░░░░░░░░░�
 <!--END:REPOS-->
 
 <p align="right"><!--START:UPDATED-->
-<sub>Last updated: 2026-12-20 14:22 (UTC−5)</sub>
+<sub>Last updated: 2026-12-20 14:29 (UTC−5)</sub>
 <!--END:UPDATED--></p>
 
 ---
