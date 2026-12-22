@@ -234,7 +234,7 @@ Bilingual (ES/EN) portfolio with an animated pixel-art background, a self-typing
 | Pull requests (last 12 months) | **1** |
 | Contributions (last 30 days) | **9** |
 | Active days (last 12 months) | **16** |
-| Current streak | **1 day** |
+| Current streak | **0 days** |
 | Longest streak | **3 days** |
 | Public repositories | **8** |
 | Stars received | **0** |
@@ -272,7 +272,7 @@ Java        █░░░░░░░░░░░░░░░░░░░░░�
 <!--END:REPOS-->
 
 <p align="right"><!--START:UPDATED-->
-<sub>Last updated: 2026-12-21 08:05 (UTC−5)</sub>
+<sub>Last updated: 2026-12-22 07:45 (UTC−5)</sub>
 <!--END:UPDATED--></p>
 
 ---
